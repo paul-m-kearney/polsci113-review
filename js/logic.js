@@ -29,15 +29,20 @@
   }
   const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
   const itemOf = (bank, id) => bank.items.find(i => i.id === id) || null;
+  // The third part of an id is its board: 'PAR-100-3' and 'IDS-100-3b' are both on Board 3.
+  const boardOf = it => parseInt(String(it.id).split('-')[2], 10);
 
   // choice: 1..4 for a fixed board, or 'random' for one item drawn per cell.
+  // A cell with several items on the same board (the IDs column has four per board) draws one of them,
+  // so replaying a board brings up different terms there.
   function buildBoard(bank, choice, rng, opts) {
     const cells = {};
     for (const c of bank.categories) {
       cells[c.key] = {};
       for (const v of bank.values) {
         const pool = bank.items.filter(i => i.cat === c.key && i.value === v).sort(byId);
-        const item = choice === 'random' ? pick(pool, rng) : pool.find(i => i.id.endsWith('-' + choice));
+        const mine = choice === 'random' ? pool : pool.filter(i => boardOf(i) === choice);
+        const item = mine.length === 1 ? mine[0] : mine.length ? pick(mine, rng) : null;
         if (!item) throw new Error('no item for ' + c.key + ' ' + v + ' board ' + choice);
         cells[c.key][v] = item.id;
       }
@@ -168,7 +173,7 @@
     return s;
   }
 
-  return { VERSION, WAGER_FLOOR, MIN_TEAMS, MAX_TEAMS, TEAM_NAMES, rngFrom, shuffle, itemOf, buildBoard, boardIds, newGame, choiceOrder, wagerLimits,
+  return { VERSION, WAGER_FLOOR, MIN_TEAMS, MAX_TEAMS, TEAM_NAMES, rngFrom, shuffle, itemOf, boardOf, buildBoard, boardIds, newGame, choiceOrder, wagerLimits,
     clampWager, isPlayed, hasAttempted, markAttempt, closeClue, remaining, isBoardDone, startFinal, markFinal, finish,
     leaders, missed, setScore, restore };
 });

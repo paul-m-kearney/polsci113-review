@@ -1,9 +1,10 @@
 # POLSCI 113 Review Game: Question Bank
 
-*1.0, 2026-11-20*
+*1.1, 2026-12-02 (adds the IDs category: one clue per term on the final-exam ID list)*
 
-- 125 questions: 6 categories × 5 point values × 4 questions each (120), plus 5 Final Jeopardy questions.
-- The last digit of each id is the board number, so the bank makes four complete boards with no repeats.
+- 204 questions: 6 topic categories × 5 point values × 4 questions each (120), 79 IDs (one per term on the final-exam ID list), and 5 Final Jeopardy questions.
+- The third part of each id is the board number (PAR-300-2 and IDS-300-2b are on Board 2), so the bank makes four complete boards with no repeats. The IDs column holds three or four terms per board in each row; the game draws one of them each time.
+- IDs items give the term as it appears on the ID list. Terms not taught in a discussion deck show no week and cite 'Final exam ID list, standard definition'.
 - In team play the clue is shown alone and the host reveals the answer. In solo play the four choices are shown, in shuffled order. Here the correct choice is always listed first and marked.
 - To change an item, send its id and the change. This file is rebuilt from the bank, so edits made here are not read back.
 
@@ -1638,6 +1639,1203 @@ Answer: **An internal revolt**
 - D. A French and Russian betrayal
 
 Why: After the 1991 Shiite and Kurdish uprisings, internal threats were his highest concern; the military's main job was protecting the regime.
+
+## IDs
+
+### 100 points
+
+**IDS-100-1a**  (Week 1, Waltz; slide: The System Has Three Big Features)
+
+ID term: *Anarchy*
+
+Clue: What is the ordering principle of international politics, which Waltz insists is not chaos but simply the absence of any government above sovereign states?
+
+Answer: **Anarchy**
+
+- A. Anarchy  ✓
+- B. Hierarchy
+- C. Unipolarity
+- D. Sovereignty
+
+Why: Anarchy means no overarching authority, not disorder. Waltz contrasts it with hierarchy, where someone is in charge, as inside a state. Under anarchy each state must look after itself: a self-help system.
+
+**IDS-100-1b**  (Week 11, Nye, UGCC ch. 5; slide: The Balance of Terror)
+
+ID term: *Mutually Assured Destruction (MAD)*
+
+Clue: What condition holds when each superpower can absorb a nuclear attack and still destroy the other, so that starting a nuclear war would be suicidal?
+
+Answer: **Mutually Assured Destruction (MAD)**
+
+- A. Mutually Assured Destruction (MAD)  ✓
+- B. Extended deterrence
+- C. Preemptive strike
+- D. Collective security
+
+Why: MAD rests on secure second-strike forces on both sides. The course calls the superpower standoff the balance of terror, which coincided with bipolarity; nuclear optimists credit it with making great-power war too dangerous to fight.
+
+**IDS-100-1c**  (Week 10, Haass & O'Sullivan; Feaver & Lorber; slide: Economic Statecraft: Carrots, Sticks, and Chokepoints)
+
+ID term: *Positive sanctions vs. negative sanctions*
+
+Clue: In economic statecraft, what are rewards such as aid, trade deals, or sanctions relief called, as opposed to penalties such as embargoes and asset freezes?
+
+Answer: **Positive sanctions (carrots)**
+
+- A. Positive sanctions  ✓
+- B. Negative sanctions
+- C. Smart sanctions
+- D. Soft power
+
+Why: Positive sanctions reward a target for changing its behavior (carrots); negative sanctions punish or threaten it (sticks). In everyday use, and in most of the course, “sanctions” means only the penalties. Feaver and Lorber note that every stick implies a carrot.
+
+**IDS-100-1d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Treaty of Westphalia*
+
+Clue: Which 1648 peace settlement, ending the Thirty Years' War, is conventionally seen as the birth of the modern system of sovereign states that do not interfere in one another's internal affairs?
+
+Answer: **The Treaty (Peace) of Westphalia**
+
+- A. Treaty of Westphalia  ✓
+- B. Congress of Vienna
+- C. Treaty of Versailles
+- D. Treaty of Utrecht
+
+Why: The Peace of Westphalia (the treaties of Münster and Osnabrück) is the symbolic origin of Westphalian sovereignty: territorial states, no authority above them, and non-interference. Krasner (Week 2) stresses that practice never fully matched the ideal.
+
+**IDS-100-2a**  (Week 2, Nye & Welch (and Week 12); slide: IR System Power Configurations)
+
+ID term: *Bipolarity vs. unipolarity vs. multipolarity*
+
+Clue: What term describes an international system with three or more dominant powers, the kind Mearsheimer warned Europe would return to after the Cold War?
+
+Answer: **Multipolarity**
+
+- A. Multipolarity  ✓
+- B. Bipolarity
+- C. Unipolarity
+- D. Hegemony
+
+Why: Unipolar: one dominant power. Bipolar: two, as in the Cold War. Multipolar: three or more. Waltz argued bipolarity is stable because it simplifies calculations; Mearsheimer predicted a return to multipolarity would make crises and war in Europe more likely.
+
+**IDS-100-2b**  (Week 2, Nye & Welch; slide: Power)
+
+ID term: *Hard power vs. Soft power*
+
+Clue: What kind of power gets another actor to do what it otherwise would not, through coercion such as military threats or sanctions?
+
+Answer: **Hard power**
+
+- A. Hard power  ✓
+- B. Soft power
+- C. Relative power
+- D. Interdependence
+
+Why: Hard power (coercion) makes others do what they would not otherwise do. Soft power (persuasion) gets others to want what you want, through culture, values, and diplomacy. Nye argues power is shifting away from its emphasis on military force.
+
+**IDS-100-2c**  (Week 3, Etzioni; slide: Etzioni: Self-Determination)
+
+ID term: *Self-determination*
+
+Clue: Woodrow Wilson championed it after World War I and the UN Charter endorses it. What is the principle that a people has the right to choose its own political status and government?
+
+Answer: **Self-determination**
+
+- A. Self-determination  ✓
+- B. Sovereignty
+- C. Nationalism
+- D. Collective security
+
+Why: Self-determination is the right of peoples to decide their political future, from autonomy to independence. It drove decolonization, but pushed too far it can splinter states along ethnic lines, the danger Etzioni (Week 3) warns about.
+
+**IDS-100-2d**  (Week 2, Mearsheimer; slide: Hegemons & Relative Power)
+
+ID term: *Zero-sum games*
+
+Clue: What do we call a situation in which one side's gain is exactly the other side's loss, so the total never changes?
+
+Answer: **A zero-sum game**
+
+- A. Zero-sum game  ✓
+- B. Positive-sum game
+- C. Prisoner's Dilemma
+- D. Relative gains
+
+Why: In a zero-sum game what one side wins the other loses; in a positive-sum game both can gain. Mearsheimer's relative-power thinking treats politics as zero-sum. But a deal can be positive-sum, leaving both richer, and still fail on relative gains if a rival gains more.
+
+**IDS-100-3a**  (Week 11, Nye, UGCC ch. 5; slide: Détente and Its Limits)
+
+ID term: *Detente*
+
+Clue: What name was given to Nixon's policy of easing tensions with the Soviet Union, which brought the SALT I arms control agreement in 1972?
+
+Answer: **Détente**
+
+- A. Détente  ✓
+- B. Containment
+- C. Rollback
+- D. Collective security
+
+Why: Détente means a relaxation of tensions between rivals. Under Nixon it became a way to pursue containment through arms control and diplomacy. It was strained from 1973 and ended with the Soviet invasion of Afghanistan in 1979.
+
+**IDS-100-3b**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Groupthink*
+
+Clue: What is Irving Janis's term for the way a close-knit decision group, such as Kennedy's advisers planning the Bay of Pigs invasion, suppresses doubts in pursuit of consensus?
+
+Answer: **Groupthink**
+
+- A. Groupthink  ✓
+- B. Motivated bias
+- C. Fundamental attribution error
+- D. Bureaucratic politics
+
+Why: Janis (1972): pressure for unanimity leads members to censor their doubts, ignore alternatives, and feel invulnerable, producing a flawed decision. The Bay of Pigs (1961) is his classic case; Kennedy's more open process in the Cuban Missile Crisis is the usual contrast.
+
+**IDS-100-3c**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Prisoner's Dilemma*
+
+Clue: In which two-player game does each side do better by defecting whatever the other does, so both end up worse off than if both had cooperated?
+
+Answer: **The Prisoner's Dilemma**
+
+- A. Prisoner's Dilemma  ✓
+- B. Stag Hunt
+- C. Zero-sum game
+- D. Tit-for-tat
+
+Why: Defecting is each player's best move whatever the other does, yet both would be better off cooperating: individually rational choices produce a collectively bad result, as in arms races. Unlike Walt's Stag Hunt (Week 15), cooperating does not pay even if you trust the other side.
+
+**IDS-100-3d**  (Week 9, UN system; slide: The Security Council)
+
+ID term: *UN Security Council*
+
+Clue: Which UN body has fifteen members, five of them permanent with a veto, and can make decisions binding on all members, including sanctions and the use of force?
+
+Answer: **The UN Security Council**
+
+- A. UN Security Council  ✓
+- B. UN General Assembly
+- C. International Court of Justice
+- D. UN Secretariat
+
+Why: The permanent five are the U.S., UK, France, Russia, and China; the other ten are elected for two-year terms. Decisions need 9 of 15 votes, and any permanent member can veto a substantive (not procedural) question. Its Chapter VII power to bind sets it apart from the General Assembly.
+
+**IDS-100-4a**  (Week 5, Walt; slide: When Do States Balance vs. Bandwagon?)
+
+ID term: *Free-rider problem*
+
+Clue: What problem arises when an actor enjoys a shared benefit, such as an alliance's protection, while letting others pay for it?
+
+Answer: **The free-rider problem**
+
+- A. Free-rider problem  ✓
+- B. Moral hazard
+- C. Bandwagoning
+- D. Collective security
+
+Why: Public goods such as security or a stable climate cannot be withheld from those who do not pay, so each actor is tempted to let others carry the cost, and the good is underprovided. Walt notes that a weak state that balances does best to free ride, which links to NATO burden-sharing debates.
+
+**IDS-100-4b**  (Week 3, Lind; Lieven & McDougall; slide: Nationalism)
+
+ID term: *Nationalism*
+
+Clue: What political ideology holds that a people bound by shared culture, history, or language forms a nation that deserves its own state and its members' first loyalty?
+
+Answer: **Nationalism**
+
+- A. Nationalism  ✓
+- B. Cosmopolitanism
+- C. Imperialism
+- D. Liberalism
+
+Why: In the course, nationalism is a nonmilitary force reshaping power (Nye), a cause of World War I (French revenge over Alsace-Lorraine), and, for Lind, a necessary but not sufficient condition for democracy. Cosmopolitans, by contrast, put loyalty to humanity first.
+
+**IDS-100-4c**  (Week 12, Sagan; slide: Two Points of Agreement)
+
+ID term: *Non-proliferation treaty (NPT)*
+
+Clue: Which 1968 treaty lets five recognized nuclear-weapon states keep their arsenals while other members promise not to acquire the bomb, in exchange for help with peaceful nuclear energy and a pledge of disarmament talks?
+
+Answer: **The Non-Proliferation Treaty (NPT)**
+
+- A. Non-Proliferation Treaty (NPT)  ✓
+- B. Comprehensive Test Ban Treaty
+- C. SALT I
+- D. Rome Statute
+
+Why: The NPT (signed 1968, in force 1970) anchors the nonproliferation regime; non-nuclear members accept IAEA inspections. The literature Sagan reviews holds that it has no significant effect on proliferation. Sagan disagrees: no non-nuclear democracy has cheated on its NPT commitments.
+
+**IDS-100-4d**  (Week 5, Jervis; slide: The Security Dilemma, and When It Bites)
+
+ID term: *Security dilemma*
+
+Clue: Neither state wants war, but each arms for its own defense, the other sees a threat and arms in turn, and both end up less safe. What concept names this trap?
+
+Answer: **The security dilemma**
+
+- A. Security dilemma  ✓
+- B. Offense-defense balance
+- C. Balance of threat
+- D. Bandwagoning
+
+Why: Jervis: an increase in one state's security decreases the security of others, so nobody has to want war for the spiral to run. It is worst when offense has the advantage and offensive weapons cannot be told apart from defensive ones.
+
+### 200 points
+
+**IDS-200-1a**  (Week 5, Walt; slide: What Does Each World Look Like?)
+
+ID term: *Balancing vs. Bandwagoning*
+
+Clue: Walt says a state facing a threatening power can join others to oppose it or side with it. Which pair of terms names these two choices?
+
+Answer: **Balancing vs. bandwagoning**
+
+- A. Balancing vs. bandwagoning  ✓
+- B. Balance of power vs. balance of threat
+- C. Buck-passing vs. chain-ganging
+- D. Collective security vs. collective defense
+
+Why: Balancing: aligning against the threatening power, which Walt says is more common. Bandwagoning: aligning with it, likelier for weak states with few possible allies. In a balancing world threatening behavior is punished; in a bandwagoning world it is rewarded.
+
+**IDS-200-1b**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Democratic Peace Theory*
+
+Clue: Which theory, rooted in Kant and developed by Doyle and Russett, holds that democracies almost never go to war with one another, though they do fight non-democracies?
+
+Answer: **Democratic peace theory**
+
+- A. Democratic peace theory  ✓
+- B. Hegemonic stability theory
+- C. Power transition theory
+- D. Balance of threat
+
+Why: The strongest finding is about pairs: democracies fight wars about as often as other states, but rarely against each other. Explanations stress shared norms of compromise and institutional limits on leaders. Not the “domestic democratic peace” of Week 14 (Davenport), which is about repression at home.
+
+**IDS-200-1c**  (Week 10, Farrell & Newman; Frankel; slide: Weaponized Interdependence)
+
+ID term: *Interdependence*
+
+Clue: What do Keohane and Nye call the condition in which ties of trade, finance, and travel bind countries so closely that events in one impose costs on the others?
+
+Answer: **Interdependence**
+
+- A. Interdependence  ✓
+- B. Autarky
+- C. Fungibility
+- D. Hegemonic stability
+
+Why: Liberals argue interdependence raises the cost of conflict. Farrell and Newman show it can be weaponized: control of hubs such as dollar clearing or SWIFT becomes a tool of coercion. Mearsheimer notes interdependence peaked from 1890 to 1914, yet war came.
+
+**IDS-200-1d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Tit-for-tat*
+
+Clue: Which strategy won Axelrod's computer tournaments of the repeated Prisoner's Dilemma by cooperating on the first move and then copying whatever the other player did last?
+
+Answer: **Tit-for-tat**
+
+- A. Tit-for-tat  ✓
+- B. Always defect
+- C. Grim trigger
+- D. Bandwagoning
+
+Why: Tit-for-tat is nice (it never defects first), retaliatory (it punishes defection at once), forgiving (it returns to cooperation), and clear. Axelrod's lesson: when players expect to meet again, reciprocity can sustain cooperation even under anarchy.
+
+**IDS-200-2a**  (Week 15, Walt; slide: Walt: Why Cooperation Is Hard)
+
+ID term: *Collective action problem*
+
+Clue: Every state would gain if all cut carbon emissions, but each is tempted to let the others bear the cost, so too little gets done. What general problem is this?
+
+Answer: **A collective action problem**
+
+- A. Collective action problem  ✓
+- B. Relative gains
+- C. Security dilemma
+- D. Zero-sum game
+
+Why: A collective action problem arises when a group shares an interest but individual incentives work against it, usually through free riding. Walt (Week 15) applies it to climate change through the Stag Hunt, where cooperating pays only if you trust the others to do the same, and argues small forums like the G-7 or G-20 beat all-inclusive summits.
+
+**IDS-200-2b**  (Final exam ID list, standard definition (see Weeks 10 and 11); slide: Not in a discussion deck)
+
+ID term: *Deterrence vs. compellence*
+
+Clue: Schelling distinguished threats meant to stop an adversary from starting something from threats meant to make it do something, or undo what it has done. What is the second kind called?
+
+Answer: **Compellence**
+
+- A. Compellence  ✓
+- B. Deterrence
+- C. Brute force
+- D. Containment
+
+Why: Deterrence protects the status quo: don't act, or else. Compellence demands a change and is usually harder, because the target must visibly back down, often by a deadline. Feaver and Lorber's coercive diplomacy (Week 10) is a form of compellence.
+
+**IDS-200-2c**  (Week 9, Keohane; slide: How Institutions Work, and the Objections)
+
+ID term: *Liberalism (Neo-Liberalism)*
+
+Clue: Which paradigm says genuine cooperation is possible under anarchy and, in its institutionalist form associated with Keohane, that institutions help by lowering transaction costs and uncertainty?
+
+Answer: **Liberalism (neoliberal institutionalism)**
+
+- A. Liberalism (neo-liberalism)  ✓
+- B. Neo-realism
+- C. Constructivism
+- D. Offensive realism
+
+Why: Liberals stress non-state actors, welfare as well as power, and tools besides force. Neoliberal institutionalism accepts anarchy and self-interested states but argues institutions make commitments credible and share information. Not to be confused with economic “neoliberalism,” the free-market policy agenda.
+
+**IDS-200-2d**  (Final exam ID list, standard definition (see Week 9); slide: Not in a discussion deck)
+
+ID term: *Pacta sunt servanda*
+
+Clue: What Latin principle, codified in Article 26 of the 1969 Vienna Convention on the Law of Treaties, holds that treaties in force must be kept in good faith?
+
+Answer: **Pacta sunt servanda**
+
+- A. Pacta sunt servanda  ✓
+- B. Jus ad bellum
+- C. Jus in bello
+- D. Rebus sic stantibus
+
+Why: “Agreements must be kept” is the foundation of treaty law. With no world government to enforce it, compliance rests on reciprocity, reputation, and the costs of breaking commitments (Simmons, Week 9).
+
+**IDS-200-3a**  (Week 11, Nye, UGCC ch. 5; slide: Three Schools of Thought)
+
+ID term: *Collective security*
+
+Clue: What arrangement, attempted by the League of Nations and the UN, commits all states to act together against any aggressor, whoever it is, rather than forming an alliance against one specific enemy?
+
+Answer: **Collective security**
+
+- A. Collective security  ✓
+- B. Collective defense
+- C. Balance of power
+- D. Détente
+
+Why: Collective security is universal: all against any aggressor, even a member. Collective defense, as in NATO, is an alliance against an outside threat. The League failed in Manchuria and Ethiopia; traditionalists note the U.S. proposed collective security through the UN, and Stalin chose expansion.
+
+**IDS-200-3b**  (Week 11, Nye, UGCC ch. 5; slide: Assessing Nuclear Deterrence)
+
+ID term: *Extended deterrence*
+
+Clue: When a state threatens retaliation to protect an ally rather than its own territory, as with the U.S. nuclear umbrella over Western Europe, what is this called?
+
+Answer: **Extended deterrence**
+
+- A. Extended deterrence  ✓
+- B. Collective security
+- C. Deterrence by denial
+- D. Offshore balancing
+
+Why: Its weak point is credibility: would the U.S. really risk New York to defend Bonn? Doubts like these pushed France to build its own bomb, and fear that an ally will not retaliate is one of the reasons states go nuclear (Week 12).
+
+**IDS-200-3c**  (Week 6, Gilpin; slide: Adding Gilpin's Own Column)
+
+ID term: *National Interest*
+
+Clue: What do realists call the goals a state pursues for the nation as a whole, which Morgenthau defined in terms of power and Gilpin says are set partly by elites and partly by cultural values?
+
+Answer: **The national interest**
+
+- A. National interest  ✓
+- B. Balance of power
+- C. Soft power
+- D. Self-determination
+
+Why: Classical realists treat the national interest, defined as power, as the guide to policy. Gilpin (Week 6) takes nation-states pursuing what they define as their national interest as the main actors, and mercantilism makes maximizing it the goal of economic activity.
+
+**IDS-200-3d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Tragedy of the Commons*
+
+Clue: What is Garrett Hardin's term for the way users of a shared resource that no one owns, such as ocean fisheries, each take more than is sustainable until the resource is ruined for all?
+
+Answer: **The tragedy of the commons**
+
+- A. Tragedy of the commons  ✓
+- B. Moral hazard
+- C. Coordination problem
+- D. Security dilemma
+
+Why: Hardin (1968): each user gets the full benefit of taking more but bears only a share of the cost, so rational individual choices exhaust the commons. Remedies include property rights, regulation, and international regimes; climate change is often framed this way.
+
+**IDS-200-4a**  (Week 3, Preview of constructivism; slide: Preview: Constructivism)
+
+ID term: *Constructivism*
+
+Clue: Which approach, summed up in Wendt's line that “anarchy is what states make of it,” holds that identities, norms, and interests are socially constructed rather than fixed?
+
+Answer: **Constructivism**
+
+- A. Constructivism  ✓
+- B. Neo-realism
+- C. Offensive realism
+- D. Regime theory
+
+Why: Constructivists argue that ideas and shared norms shape what states want and how they see each other, so the same anarchy can be friendly or hostile. The course preview places constructivism on the liberal side of the tree; Simmons's socialization mechanism (Week 9) is the constructivist path.
+
+**IDS-200-4b**  (Final exam ID list, standard definition (see Week 12); slide: Not in a discussion deck)
+
+ID term: *First strike vs. second strike capability*
+
+Clue: What is the ability to absorb a surprise nuclear attack and still retaliate with devastating force, the capability that makes mutual deterrence stable?
+
+Answer: **Second-strike capability**
+
+- A. Second-strike capability  ✓
+- B. First-strike capability
+- C. Preemptive strike
+- D. Extended deterrence
+
+Why: A first-strike capability could destroy an enemy's nuclear forces before they launch; a second-strike capability survives such an attack (hidden submarines, hardened silos). Secure second strikes on both sides produce MAD. Waltz's convincing deterrent needs a force that can survive a first strike (Week 12).
+
+**IDS-200-4c**  (Final exam ID list, standard definition (see Week 12); slide: Not in a discussion deck)
+
+ID term: *Horizontal vs. vertical proliferation*
+
+Clue: What is the spread of nuclear weapons to states that did not have them before called, as opposed to the growth of existing arsenals?
+
+Answer: **Horizontal proliferation**
+
+- A. Horizontal proliferation  ✓
+- B. Vertical proliferation
+- C. Extended deterrence
+- D. Nuclear optimism
+
+Why: Horizontal proliferation means more states with the bomb, the Week 12 question that divides Waltz from the worriers. Vertical proliferation means existing nuclear states building bigger or better arsenals, as in the superpower arms race or China's buildup today.
+
+**IDS-200-4d**  (Final exam ID list, standard definition (see Week 9); slide: Not in a discussion deck)
+
+ID term: *Unitary rational*
+
+Clue: Which assumption, common in realism, treats the state as a single decision-maker that weighs its options and picks the one that best serves its interests?
+
+Answer: **The unitary rational actor**
+
+- A. Unitary rational actor  ✓
+- B. Groupthink
+- C. Bureaucratic politics
+- D. Motivated bias
+
+Why: Unitary: the state acts as one. Rational: it weighs costs and benefits to reach its goals. Johns's sociological perspective (Week 9) drops the first part, treating states as collectives of individuals with diverse preferences; bureaucratic politics and groupthink challenge both parts.
+
+### 300 points
+
+**IDS-300-1a**  (Week 5, Fearon; slide: Fearon's Two Mechanisms)
+
+ID term: *Asymmetric information*
+
+Clue: When one side in a crisis knows its own resolve and strength better than its rival does, and has reason to bluff about them, what condition can lead to a war both would rather avoid?
+
+Answer: **Asymmetric (private) information**
+
+- A. Asymmetric information  ✓
+- B. Commitment problem
+- C. Security dilemma
+- D. Moral hazard
+
+Why: Asymmetric information: one party knows something the other does not. Fearon's first mechanism for war is private information about resolve and capabilities plus an incentive to misrepresent it, so the sides cannot find the deal both prefer to fighting. His second is commitment problems.
+
+**IDS-300-1b**  (Week 11, Nye, UGCC ch. 5; slide: Deterrence and Just War)
+
+ID term: *Jus in bello vs. Jus ad bellum*
+
+Clue: Classical just war theory has two parts: rules for when going to war is justified, and rules for how a war may be fought, such as sparing civilians and using proportionate force. What is the second part called?
+
+Answer: **Jus in bello**
+
+- A. Jus in bello  ✓
+- B. Jus ad bellum
+- C. Pacta sunt servanda
+- D. Lawfare
+
+Why: Jus ad bellum (justice of war): just cause, legitimate authority, right intention, last resort. Jus in bello (justice in war): discriminate between combatants and civilians, and use proportionate means. Nuclear deterrence threatens what jus in bello forbids, the mass killing of civilians (Week 11).
+
+**IDS-300-1c**  (Week 3, Waltz (Week 1); realism tree; slide: Where We've Been: Realism & Liberalism)
+
+ID term: *Realism vs. Neo-Realism*
+
+Clue: Classical realists such as Morgenthau trace power politics to human nature. Which version of realism, founded by Waltz, traces it instead to the anarchic structure of the international system?
+
+Answer: **Neo-realism (structural realism)**
+
+- A. Neo-realism  ✓
+- B. Classical realism
+- C. Neo-liberalism
+- D. Constructivism
+
+Why: Both see states competing for power and security. Classical realism roots the drive for power in human nature, the first image. Neo-realism says anarchy and the distribution of capabilities push states into self-help whoever leads them, the third image. Mearsheimer's offensive realism is a branch of neo-realism.
+
+**IDS-300-1d**  (Week 14, Crenshaw (Pape, Abrahms); slide: Purposes and Effectiveness)
+
+ID term: *Suicide terrorism*
+
+Clue: Pape argues that this tactic follows a strategic logic: campaigns mostly aim to coerce democracies into withdrawing their forces from territory the attackers see as their homeland. What tactic is it?
+
+Answer: **Suicide terrorism**
+
+- A. Suicide terrorism  ✓
+- B. Insurgency
+- C. Lawfare
+- D. Nonviolent resistance
+
+Why: Pape (Dying to Win, 2005) finds that suicide campaigns are mostly nationalist, aimed at democracies seen as vulnerable to coercion, over foreign occupation. Abrahms counters that terrorism rarely achieves its political goals (Week 14).
+
+**IDS-300-2a**  (Week 5, Walt (reading; in the deck only as a note); slide: Walt: Alliances, Balancing and Bandwagoning)
+
+ID term: *Balance of power vs. Balance of threat*
+
+Clue: Walt argues states ally against the power that seems most dangerous, judged by its aggregate power, nearness, offensive capability, and aggressive intentions, not simply against the strongest. What is his theory called?
+
+Answer: **Balance of threat**
+
+- A. Balance of threat  ✓
+- B. Balance of power
+- C. Bandwagoning
+- D. Offense-defense balance
+
+Why: Balance of power: states balance against concentrations of capability. Balance of threat (Walt): they balance against threats, which is why Western Europe and Japan sided with the stronger United States against the nearer, more menacing Soviet Union. Critics call the theory circular.
+
+**IDS-300-2b**  (Week 10, Haass & O'Sullivan; slide: Haass and O'Sullivan: Honey and Vinegar)
+
+ID term: *Honey vs. vinegar in economic statecraft*
+
+Clue: In Haass and O'Sullivan's title metaphor for economic statecraft, what does the “honey” stand for?
+
+Answer: **Incentives and engagement (carrots)**
+
+- A. Incentives offered to engage a target (carrots)  ✓
+- B. Penalties such as sanctions (sticks)
+- C. Cultural attraction (soft power)
+- D. Threats of military force
+
+Why: Honey means incentives and conditional engagement; vinegar means sanctions and penalties. Haass and O'Sullivan ask when engagement makes sense, for example when the target's decision-making is concentrated, and advise backing incentives with credible penalties.
+
+**IDS-300-2c**  (Final exam ID list, standard definition (see Weeks 7 and 9); slide: Not in a discussion deck)
+
+ID term: *Regime theory*
+
+Clue: Which theory studies the sets of principles, norms, rules, and decision-making procedures around which states' expectations converge in an issue area, such as trade or nonproliferation, and how they make cooperation easier?
+
+Answer: **Regime theory**
+
+- A. Regime theory  ✓
+- B. Hegemonic stability theory
+- C. Constructivism
+- D. Collective security
+
+Why: The definition is Krasner's. In Keohane's version, regimes such as the GATT/WTO or the nonproliferation regime reduce transaction costs, share information, and make commitments credible, so cooperation can outlast the hegemon that built it. Martin and Simmons (Week 7) shift the question from whether institutions matter to how.
+
+**IDS-300-2d**  (Final exam ID list, standard definition (see Week 14); slide: Not in a discussion deck)
+
+ID term: *Terrorism vs. insurgency vs. organized crime*
+
+Clue: An armed movement fights a government's soldiers and police, often with guerrilla tactics, to take control of territory or of the state itself. What is this form of violence called?
+
+Answer: **Insurgency**
+
+- A. Insurgency  ✓
+- B. Terrorism
+- C. Organized crime
+- D. Nonviolent resistance
+
+Why: Terrorism (Nye, Week 14): premeditated, politically motivated violence against noncombatant targets by subnational groups. Insurgency: armed rebellion for political control, mostly against state forces. Organized crime: violence for profit, not politics. Real groups often mix all three.
+
+**IDS-300-3a**  (Week 5, Fearon; slide: Fearon: Rationalist Explanations for War)
+
+ID term: *Bargaining model of war*
+
+Clue: Because war is costly, there should always be a deal both sides prefer to fighting. Which model of war asks why states fail to reach that deal?
+
+Answer: **The bargaining model of war**
+
+- A. Bargaining model of war  ✓
+- B. Power transition theory
+- C. Security dilemma
+- D. Democratic peace theory
+
+Why: Fearon's rationalist explanation treats war as a bargaining failure. The course's two mechanisms: private information with an incentive to misrepresent it, and commitment problems (states cannot credibly promise to keep a deal, for example as power shifts). Fearon also discusses issue indivisibility.
+
+**IDS-300-3b**  (Week 14, Chenoweth; slide: Repression and Nonviolent Resistance)
+
+ID term: *Nonviolent Resistance*
+
+Clue: Chenoweth studies coordinated mass movements that use tactics such as strikes, boycotts, and protests, chosen with an instrumental logic because they work. What is this form of contention called?
+
+Answer: **Nonviolent resistance**
+
+- A. Nonviolent resistance  ✓
+- B. Insurgency
+- C. Terrorism
+- D. Lawfare
+
+Why: Nonviolent resistance both responds to repression and provokes it. Chenoweth: repression is less effective against highly organized nonviolent dissent, and security forces' cooperation is critical to it. Her work with Stephan found nonviolent campaigns succeeded about twice as often as violent ones.
+
+**IDS-300-3c**  (Week 6, Gilpin; slide: The Major Difference, in One Line)
+
+ID term: *Relative vs. absolute gains*
+
+Clue: A trade deal would make both countries richer but would make a rival richer faster. Which concern leads a state to reject it anyway?
+
+Answer: **Relative gains**
+
+- A. Relative gains  ✓
+- B. Absolute gains
+- C. Comparative advantage
+- D. Free riding
+
+Why: Absolute gains ask “am I better off than before?” Relative gains ask “am I better off than you?” Gilpin: economics is about absolute gains, politics about relative gains. Realists such as Mearsheimer argue relative-gains worries make cooperation hard under anarchy.
+
+**IDS-300-3d**  (Week 10, Feaver & Lorber; slide: Figure 1: Pros and Cons of Sanctions)
+
+ID term: *Smart sanctions vs. “traditional” sanctions*
+
+Clue: Which kind of sanctions put more direct pressure on elites, with less collateral damage, and are easier to sustain, but lose bite over time as targets learn to evade them?
+
+Answer: **Smart (targeted, elite) sanctions**
+
+- A. Smart (targeted) sanctions  ✓
+- B. Comprehensive (traditional) sanctions
+- C. Positive sanctions
+- D. Export controls
+
+Why: Smart or targeted sanctions hit the leadership and the supporters who keep it in power (travel bans, asset freezes). Traditional or comprehensive sanctions cut trade with the whole country, so they are hard to sustain and raise ethical concerns. Emerging consensus: targeted work better against autocracies, comprehensive against democracies.
+
+**IDS-300-4a**  (Week 3, Art; slide: How Does Force Achieve Fungibility?)
+
+ID term: *Fungibility of power/force*
+
+Clue: Like money, which can buy almost anything, Art says military power can be turned to many purposes beyond war, through spillover effects and issue linkage. What property of force is this?
+
+Answer: **Fungibility**
+
+- A. Fungibility  ✓
+- B. Soft power
+- C. Interdependence
+- D. Credibility
+
+Why: Fungibility is the ability to use force for a wide variety of tasks, military and nonmilitary. Art says military power still matters because it is fungible; Nye counters that power is diffusing and shifting away from its emphasis on military force.
+
+**IDS-300-4b**  (Week 2, Mearsheimer; slide: Mearsheimer: Offensive Realism)
+
+ID term: *Offensive Realism*
+
+Clue: Which theory holds that anarchy and uncertainty about intentions drive great powers to maximize their relative power, so that no state is satisfied until it is the hegemon?
+
+Answer: **Offensive realism**
+
+- A. Offensive realism  ✓
+- B. Defensive realism
+- C. Neo-liberalism
+- D. Hegemonic stability theory
+
+Why: Mearsheimer: great powers have some offensive capability and can never be sure of others' intentions, so the surest route to survival is to be the strongest; states are not status quo powers until they dominate the system. Defensive realists reply that grabbing too much power provokes balancing.
+
+**IDS-300-4c**  (Week 12, Waltz; slide: Preventive vs. Pre-emptive War)
+
+ID term: *Preemptive vs. Preventive strike*
+
+Clue: Striking a rival now, before it grows strong enough to threaten you later, rather than because it is about to attack: what kind of strike is this?
+
+Answer: **A preventive strike**
+
+- A. Preventive strike  ✓
+- B. Preemptive strike
+- C. Compellence
+- D. Second strike
+
+Why: Preemptive: strike first because an enemy attack is imminent, which international law tolerates as self-defense. Preventive: strike to stop a future threat, such as a nuclear program, which it does not. By the course's definitions Iraq 2003 was preventive, though the 2002 National Security Strategy called it pre-emption.
+
+**IDS-300-4d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Shadow of the future*
+
+Clue: What is Axelrod's term for the way the expectation of future dealings encourages cooperation now, because a player who cheats today can be punished tomorrow?
+
+Answer: **The shadow of the future**
+
+- A. Shadow of the future  ✓
+- B. Tit-for-tat
+- C. Relative gains
+- D. Security dilemma
+
+Why: The longer and more valued the future relationship, the more cooperation pays in a repeated Prisoner's Dilemma; institutions lengthen the shadow by repeating and linking interactions. Not the same as Waltz's “shadow of violence” under anarchy (Week 1).
+
+### 400 points
+
+**IDS-400-1a**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Autarky*
+
+Clue: What is the term for a policy of economic self-sufficiency, cutting trade so a state need not depend on others, as Nazi Germany and imperial Japan sought in the 1930s?
+
+Answer: **Autarky**
+
+- A. Autarky  ✓
+- B. Interdependence
+- C. Mercantilism
+- D. Free trade
+
+Why: Autarky avoids the vulnerability that comes with interdependence but gives up the gains from trade; North Korea comes close today. The drive for self-sufficiency in raw materials helped push Germany and Japan toward conquest.
+
+**IDS-400-1b**  (Week 2, Keck & Sikkink; slide: The Boomerang Pattern)
+
+ID term: *Boomerang pattern (transnational activist networks)*
+
+Clue: Human rights groups under Argentina's military junta, shut out at home, took their case to foreign NGOs and governments, which then pressured the junta. Which pattern does this illustrate?
+
+Answer: **The boomerang pattern**
+
+- A. Boomerang pattern  ✓
+- B. Bandwagoning
+- C. Nonviolent resistance
+- D. Democratic deficit
+
+Why: Keck and Sikkink: when domestic channels are blocked, activists go around their own government, reaching international allies who push back on the home state (domestic, then international, then domestic again). Transnational advocacy networks work through information, symbolic, leverage, and accountability politics.
+
+**IDS-400-1c**  (Week 6, Gilpin; slide: Adding Gilpin's Own Column)
+
+ID term: *Hegemonic Stability Theory*
+
+Clue: Kindleberger blamed the depth of the Great Depression on the lack of a leader willing to stabilize the world economy. Which theory holds that an open, stable world economy needs a single dominant power to set and enforce its rules?
+
+Answer: **Hegemonic stability theory**
+
+- A. Hegemonic stability theory  ✓
+- B. Power transition theory
+- C. Regime theory
+- D. Offensive realism
+
+Why: A hegemon such as Britain in the 19th century or the U.S. after 1945 supplies public goods: open markets, a stable currency, a lender of last resort. Gilpin (Week 6) holds that integration is sustained more by a dominant political power than by cooperation. Regime theory asks whether cooperation can survive the hegemon's decline.
+
+**IDS-400-1d**  (Week 10, Feaver & Lorber (note); Keohane & Nye; slide: Three Determinants of Successful Coercion)
+
+ID term: *Sensitivity vs. vulnerability*
+
+Clue: Keohane and Nye distinguish how quickly and how badly a country is hurt by a change abroad, before it can adjust its policies, from the costs it still bears after adjusting. What is the first called?
+
+Answer: **Sensitivity**
+
+- A. Sensitivity  ✓
+- B. Vulnerability
+- C. Fungibility
+- D. Moral hazard
+
+Why: Sensitivity: how fast and how hard the pain lands under existing policies. Vulnerability: the costs that remain after a country changes its policies, so it depends on its alternatives. Careful: the Week 10 note ties vulnerability to the target's options; in Keohane and Nye, more options mean less vulnerability.
+
+**IDS-400-2a**  (Week 9, Johns; slide: Four Challenges to Cooperation)
+
+ID term: *Coordination problems*
+
+Clue: Johns lists four challenges to cooperation. Which one arises when states all gain from agreeing on a common rule, such as shared aviation standards, but must settle on one of several acceptable options?
+
+Answer: **A coordination problem**
+
+- A. Coordination problem  ✓
+- B. Collaboration problem
+- C. Commitment problem
+- D. Screening problem
+
+Why: In a coordination problem no one wants to cheat once a rule is chosen; the hard part is picking one, especially when states prefer different options. In a collaboration problem (a Prisoner's Dilemma) each side is tempted to defect. Johns's four: coordination, collaboration, commitment, and screening.
+
+**IDS-400-2b**  (Week 11, Nye, UGCC ch. 5; Waltz (Week 12); slide: Assessing Nuclear Deterrence; Waltz's Bottom Line)
+
+ID term: *Credibility, capability, communication*
+
+Clue: Deterrence is often said to rest on three Cs. A state may have the means to retaliate and a believable will to do so. What third C must it get right so the adversary understands the threat?
+
+Answer: **Communication**
+
+- A. Communication  ✓
+- B. Compellence
+- C. Containment
+- D. Collective security
+
+Why: Capability: the means to carry out the threat. Credibility: the adversary believes you will. Communication: the threat is clearly conveyed and understood. Fail on any one and deterrence can fail. Credibility is hardest when protecting allies (extended deterrence).
+
+**IDS-400-2c**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Moral hazard*
+
+Clue: When protection against a risk encourages the protected party to take more risks, as when a small ally provokes its rival because it counts on a great power to rescue it, what problem is this?
+
+Answer: **Moral hazard**
+
+- A. Moral hazard  ✓
+- B. Free-rider problem
+- C. Bandwagoning
+- D. Security dilemma
+
+Why: The term comes from insurance: the insured grow careless because someone else bears the cost. In IR it shows up in alliances (emboldened allies), IMF bailouts (reckless lending), and humanitarian intervention, which Kuperman argues can encourage rebels to provoke atrocities.
+
+**IDS-400-2d**  (Week 11, Nye, UGCC ch. 5; slide: Three Schools of Thought)
+
+ID term: *Traditionalist vs. revisionist interpretations of the origins of the Cold War*
+
+Clue: Which school of Cold War history blames American, not Soviet, expansionism, noting that the USSR was much weaker than the U.S. after World War II?
+
+Answer: **The revisionists**
+
+- A. Revisionists  ✓
+- B. Traditionalists
+- C. Post-revisionists
+- D. Neo-realists
+
+Why: Traditionalists blame Stalin and Soviet expansion; the U.S. had offered collective security through the UN. Revisionists blame the U.S. and Truman's harder line. Post-revisionists blame no one: the bipolar structure made conflict all but inevitable. Soviet archives opened after 1991 revived the traditionalist case (Gaddis).
+
+**IDS-400-3a**  (Final exam ID list, standard definition (see Week 2); slide: Not in a discussion deck)
+
+ID term: *De jure vs. De facto sovereignty*
+
+Clue: A rebel government controls a region, collects taxes, and runs courts there, but no other state recognizes it. What kind of sovereignty does it have?
+
+Answer: **De facto sovereignty (not de jure)**
+
+- A. De facto sovereignty  ✓
+- B. De jure sovereignty
+- C. External sovereignty
+- D. Popular sovereignty
+
+Why: De jure sovereignty is authority in law, recognized by other states; de facto sovereignty is control in fact. They can split either way: recognized governments that control little of their territory, and unrecognized ones that control a lot. Krasner (Week 2) notes recognition is often granted to governments that lack real control.
+
+**IDS-400-3b**  (Week 9, Keohane; slide: The Democratic Deficit)
+
+ID term: *Democratic Deficit*
+
+Clue: Keohane suggests answering it by invigorating transnational society, bringing networks of individuals and NGOs into institutional decision-making. What problem is this meant to fix?
+
+Answer: **The democratic deficit**
+
+- A. Democratic deficit  ✓
+- B. Boomerang pattern
+- C. Screening problem
+- D. Collective action problem
+
+Why: The democratic deficit: international organizations are run by technocrats, not elected officials, so citizens have little say over rules that bind them. The reply: IOs answer to governments, which answer to their people. The term is also widely applied to the European Union.
+
+**IDS-400-3c**  (Week 5, Jervis; slide: What Does “Advantage” Actually Mean?)
+
+ID term: *Offense-Defense Balance*
+
+Clue: What variable, shaped mainly by technology and geography, captures whether it is easier to take territory or to hold it, and so how dangerous the security dilemma is?
+
+Answer: **The offense-defense balance**
+
+- A. Offense-defense balance  ✓
+- B. Balance of threat
+- C. Balance of power
+- D. Fungibility
+
+Why: When offense has the advantage, striking first pays, arms races spiral, and the security dilemma is severe; when defense has it, states can be secure without threatening others. Jervis stresses that the perceived balance drives behavior: before World War I leaders believed in the offense, but the defense had the advantage.
+
+**IDS-400-3d**  (Week 12, Waltz; slide: Waltz's Replies)
+
+ID term: *Nuclear pessimism vs. optimism*
+
+Clue: Waltz argues that the spread of nuclear weapons may be better than feared, because they induce caution, especially in weak states. Which side of the proliferation debate does this represent?
+
+Answer: **Nuclear optimism**
+
+- A. Nuclear optimism  ✓
+- B. Nuclear pessimism
+- C. Horizontal proliferation
+- D. Extended deterrence
+
+Why: Optimists (Waltz): nuclear weapons made great-power war too dangerous to fight, and new nuclear states will be deterred too. Pessimists (Sagan, in his debate with Waltz): military organizations, accidents, preventive strikes on new programs, and weak command and control make more nuclear states more dangerous.
+
+**IDS-400-4a**  (Final exam ID list, standard definition (see Week 11); slide: Not in a discussion deck)
+
+ID term: *Deterrence by punishment vs. deterrence by denial*
+
+Clue: Rather than threatening to retaliate, a state fortifies its border and deploys strong air defenses so that any attack would simply fail. What kind of deterrence is this?
+
+Answer: **Deterrence by denial**
+
+- A. Deterrence by denial  ✓
+- B. Deterrence by punishment
+- C. Compellence
+- D. Extended deterrence
+
+Why: Deterrence by punishment threatens unacceptable costs after an attack, as with nuclear retaliation. Deterrence by denial convinces the attacker it cannot reach its goal. A related course distinction (Week 11): deterrence prevents an attack by threatening punishment, while defense limits the damage if an attack comes.
+
+**IDS-400-4b**  (Final exam ID list, standard definition (see Weeks 5 and 6); slide: Not in a discussion deck)
+
+ID term: *Power Transition Theory*
+
+Clue: Organski argued that war is most likely when a rising, dissatisfied challenger approaches parity with the dominant state. Which theory is this?
+
+Answer: **Power transition theory**
+
+- A. Power transition theory  ✓
+- B. Hegemonic stability theory
+- C. Balance of threat
+- D. Offensive realism
+
+Why: Power transition theory (Organski, 1958) sees a hierarchical order in which danger peaks as a dissatisfied rising power nears the leader's strength; it frames much of the worry about China and the U.S. Compare Fearon's prevention logic (Week 5): states cannot trust a bargain as power shifts.
+
+**IDS-400-4c**  (Week 10, Feaver & Lorber; slide: The Selection Effect)
+
+ID term: *Selection bias/effects for sanctions*
+
+Clue: If a target expects a sanctions threat to hurt enough, it gives in before sanctions are ever imposed, so the sanctions we observe are mostly the hard cases. What is this problem called?
+
+Answer: **A selection effect (selection bias)**
+
+- A. Selection effect  ✓
+- B. Moral hazard
+- C. Free-rider problem
+- D. Motivated bias
+
+Why: Feaver and Lorber: the only sanctions we see applied are cases where the threat did not work, so studies that count only applied sanctions may understate how well sanctions work. The same logic: the only wars we see are those where deterrence failed, and states join the treaties they already intend to keep.
+
+**IDS-400-4d**  (Week 2, Nye & Welch; slide: States Have Two Core Characteristics)
+
+ID term: *Sovereignty (Internal vs. External)*
+
+Clue: A government's supreme authority over the people and territory inside its borders is one face of sovereignty. What is the other face: independence from outside control and recognition as an equal by other states?
+
+Answer: **External sovereignty**
+
+- A. External sovereignty  ✓
+- B. Internal sovereignty
+- C. De facto sovereignty
+- D. Self-determination
+
+Why: Internal sovereignty: supreme authority at home. External sovereignty: freedom from outside authority and recognition by other states, the basis of non-interference. The course asks where the right to govern comes from: coercive authority, democratic legitimacy, or external recognition (Week 2).
+
+### 500 points
+
+**IDS-500-1a**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Customary law vs. positive law*
+
+Clue: Diplomatic immunity bound states for centuries before any treaty wrote it down, because states consistently practiced it and accepted it as legally required. What kind of international law is this?
+
+Answer: **Customary law**
+
+- A. Customary law  ✓
+- B. Treaty law
+- C. Natural law
+- D. Soft law
+
+Why: Customary law: unwritten rules from general state practice accepted as law (opinio juris), which can bind states that never signed anything. Positive law here means law deliberately enacted and written down, chiefly treaties; legal theorists also count custom as positive law, since both rest on state consent. Diplomatic immunity was codified globally only in 1961.
+
+**IDS-500-1b**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Fundamental Attribution Error*
+
+Clue: Leaders tend to explain a rival's hostile actions by its aggressive nature but their own similar actions by the pressures of the situation. What psychological bias is this?
+
+Answer: **The fundamental attribution error**
+
+- A. Fundamental attribution error  ✓
+- B. Motivated bias
+- C. Groupthink
+- D. Bandwagoning
+
+Why: Lee Ross's term: we overrate character and underrate circumstances when explaining other people's behavior, while the related actor-observer bias lets us excuse our own by circumstances. In IR it feeds the security dilemma: each side reads the other's defensive moves as proof of hostile intent while seeing its own as forced.
+
+**IDS-500-1c**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Offshore balancing vs. ‘On-shore’ balancing*
+
+Clue: Mearsheimer and Walt want most U.S. forces brought home from Europe and the Persian Gulf, to return only if a rival threatens to dominate Europe, Northeast Asia, or the Gulf and local states cannot stop it. What grand strategy is this?
+
+Answer: **Offshore balancing**
+
+- A. Offshore balancing  ✓
+- B. On-shore balancing (deep engagement)
+- C. Bandwagoning
+- D. Containment
+
+Why: Offshore balancing: stay over the horizon, let local powers check rising rivals, and step in only if they fail, saving costs and avoiding entanglement. On-shore balancing (deep engagement, forward presence): keep troops and bases in key regions to deter rivals and reassure allies, as the U.S. has since 1945.
+
+**IDS-500-1d**  (Final exam ID list, standard definition (see Week 6); slide: Not in a discussion deck)
+
+ID term: *Structure vs. process*
+
+Clue: Nye and Welch describe an international system by two features: how power is distributed among its units, and the regular patterns of interaction among them. What are these two features called?
+
+Answer: **Structure and process**
+
+- A. Structure and process  ✓
+- B. Anarchy and hierarchy
+- C. Sensitivity and vulnerability
+- D. Capability and credibility
+
+Why: Structure: the distribution of power (unipolar, bipolar, multipolar). Process: how the units interact, which can change while the structure stays the same, as when shared norms moderated the 19th-century balance of power. Gilpin (Week 6) reports Keohane and Nye's shorthand: politics is structure, economics is process.
+
+**IDS-500-2a**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Natural vs. positive law*
+
+Clue: Grotius and earlier theorists held that some rules bind all states because they follow from reason, morality, or divine will, whether or not states have agreed to them. What is this tradition called?
+
+Answer: **Natural law**
+
+- A. Natural law  ✓
+- B. Positive law
+- C. Customary law
+- D. Treaty law
+
+Why: Natural law: universal principles found by reason, binding regardless of consent. Positive law: law made by human authority, which in international law means what states have consented to through treaties and custom; positivism dominates today. Not the Athenians' “law of nature” in the Melian Dialogue (Week 8), a might-makes-right claim.
+
+**IDS-500-2b**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Motivated Bias*
+
+Clue: Jervis, Lebow, and Stein distinguish errors that come from mental shortcuts from distortions driven by a leader's emotional needs and political interests, such as wishful thinking about a failing policy. What are the second kind called?
+
+Answer: **Motivated biases**
+
+- A. Motivated bias  ✓
+- B. Fundamental attribution error
+- C. Groupthink
+- D. Selection bias
+
+Why: Unmotivated (cognitive) biases come from how the mind simplifies information; motivated biases come from what we need or want to believe. A leader committed to a risky policy may discount every warning that it will fail, as Lebow argues happened in several crises that ended in war.
+
+**IDS-500-2c**  (Final exam ID list; one common reading (Nye), not confirmed in the course decks; slide: Not in a discussion deck)
+
+ID term: *Paradox of Power*
+
+Clue: What name is given to the puzzle that great material strength often fails to deliver the outcomes a state wants, as when the strongest state since Rome finds it cannot get its way by acting alone?
+
+Answer: **The paradox of (American) power**
+
+- A. Paradox of power  ✓
+- B. Fungibility of force
+- C. Hegemonic stability
+- D. Security dilemma
+
+Why: Power resources do not automatically turn into influence. Nye's The Paradox of American Power (2002) applies this to the U.S.: unmatched, yet unable to solve terrorism, financial crises, or climate change alone. In Cuba 1962 a 17-to-1 nuclear edge did not decide the crisis (Week 11). The phrase has other uses too, so check your lecture notes.
+
+**IDS-500-2d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Core vs. periphery*
+
+Clue: In Wallerstein's world-systems theory, what is the zone of poor states that export raw materials and cheap labor to the wealthy industrial core?
+
+Answer: **The periphery**
+
+- A. The periphery  ✓
+- B. The semi-periphery
+- C. The hegemon
+- D. The Global North
+
+Why: Core: industrialized, capital-rich states that capture most of the gains. Periphery: poorer states locked into supplying raw materials and cheap labor. The semi-periphery sits in between. Dependency and world-systems theorists, in the Marxist tradition Gilpin describes (Week 6), argue the world economy itself reproduces this inequality.
+
+**IDS-500-3a**  (Final exam ID list, standard definition (see Week 9); slide: Not in a discussion deck)
+
+ID term: *Treaty law vs. customary law*
+
+Clue: Which source of international law consists of written agreements that bind only the states that consent to them, usually through ratification?
+
+Answer: **Treaty law**
+
+- A. Treaty law  ✓
+- B. Customary law
+- C. Natural law
+- D. Soft law
+
+Why: Treaty (conventional) law is explicit, written, and binds only the parties. Customary law is unwritten, grows from state practice accepted as law, and binds broadly. A rule can be both: much of the law of the sea and of diplomacy began as custom and was later written into treaties. Johns (Week 9): states make law by consenting to rules.
+
+**IDS-500-3b**  (Final exam ID list, standard definition (see Week 6); slide: Not in a discussion deck)
+
+ID term: *Harmony of interests vs. cooperation*
+
+Clue: Keohane contrasts cooperation, in which states adjust their policies to one another, with a situation in which each state's self-interested policies automatically help the others reach their goals. What is that situation called?
+
+Answer: **Harmony (of interests)**
+
+- A. Harmony of interests  ✓
+- B. Cooperation
+- C. Discord
+- D. Interdependence
+
+Why: Harmony needs no politics. Cooperation is needed precisely because interests partly conflict, and discord is what happens when no one adjusts. E.H. Carr (The Twenty Years' Crisis, ch. 4) attacked the liberal belief in a natural harmony of interests as a cover for the interests of the satisfied powers.
+
+**IDS-500-3c**  (Final exam ID list; best reading, not confirmed in the course decks; slide: Not in a discussion deck)
+
+ID term: *Society-Law Conundrum*
+
+Clue: Rules work best where a close community accepts them and a government enforces them. Between states the community is thin and no one enforces, yet those same rules are supposed to help build the community. What puzzle is this?
+
+Answer: **The society-law conundrum**
+
+- A. Society-law conundrum  ✓
+- B. Organized hypocrisy
+- C. Democratic deficit
+- D. Paradox of power
+
+Why: “Where there is society, there is law” (ubi societas, ibi ius): law grows out of a community that accepts it. Internationally the community is thin, so skeptics doubt international law is real law, while others argue that law and international society grow together (compare Week 8). This is the game's best reading; check your lecture notes.
+
+**IDS-500-3d**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Push vs. pull theories of imperialism*
+
+Clue: Theories that explain empire by pressures inside the imperial country, such as Hobson's and Lenin's claim that surplus capital needed outlets abroad, are what kind of theory of imperialism?
+
+Answer: **Push theories**
+
+- A. Push theories  ✓
+- B. Pull theories
+- C. Power transition theories
+- D. Hegemonic stability theories
+
+Why: Push (metropolitan) theories: forces at home drive expansion, such as the search for markets and investment, nationalism, or prestige. Pull (peripheral) theories: conditions in the colonized regions draw empires in, such as local crises, collaborators, and power vacuums, as Robinson and Gallagher argued for Africa.
+
+**IDS-500-4a**  (Final exam ID list, standard definition; slide: Not in a discussion deck)
+
+ID term: *Lawfare*
+
+Clue: What term, popularized by retired U.S. Air Force general Charles Dunlap, means using or misusing law as a substitute for military means to reach an operational goal?
+
+Answer: **Lawfare**
+
+- A. Lawfare  ✓
+- B. Jus ad bellum
+- C. Pacta sunt servanda
+- D. Soft power
+
+Why: Lawfare can be used by the weak, for example by placing fighters among civilians so that any strike looks like a war crime, or by states, as in China's doctrine of “legal warfare.” Critics say the label is also used to dismiss legitimate legal challenges.
+
+**IDS-500-4b**  (Final exam ID list, standard definition (see Week 9); slide: Not in a discussion deck)
+
+ID term: *Nation-state as billiard ball*
+
+Clue: Which realist image pictures states as hard, closed, alike units that interact only by colliding, so that what happens inside them does not matter?
+
+Answer: **The nation-state as billiard ball**
+
+- A. Billiard ball model  ✓
+- B. Boomerang pattern
+- C. Domino theory
+- D. Three images
+
+Why: The billiard ball model (often credited to Arnold Wolfers) treats states as unitary actors whose internal politics are irrelevant; only power and position matter. Liberals and constructivists open the ball up: Johns's sociological perspective (Week 9) sees states as collectives of individuals with diverse preferences.
+
+**IDS-500-4c**  (Week 8, Nye; slide: State Moralists)
+
+ID term: *Skeptics vs. state moralists vs. cosmopolitans*
+
+Clue: In Nye's three views of morality in international relations, which camp sees a society of states with imperfect rules, whose core rule is sovereignty?
+
+Answer: **State moralists**
+
+- A. State moralists  ✓
+- B. Skeptics
+- C. Cosmopolitans
+- D. Constructivists
+
+Why: Skeptics (realism): moral categories have no meaning in IR because there is no community or order. State moralists (realism and liberalism): a society of states governed by rules, chiefly sovereignty. Cosmopolitans (liberalism): a society of individuals with universal human rights and concern for distributive justice.
 
 ## Final Jeopardy
 

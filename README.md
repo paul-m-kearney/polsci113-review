@@ -1,6 +1,6 @@
 # POLSCI 113 Review Game
 
-A quiz-show review game for POLSCI 113, America in the World (Duke, Fall 2026). Thirty clues in six categories, one hidden bonus wager clue, and a final round. It runs in any browser with no install, no accounts, and no server.
+A quiz-show review game for POLSCI 113, America in the World (Duke, Fall 2026). Thirty-five clues in seven categories (six topics plus the final exam IDs), one hidden bonus wager clue, and a final round. It runs in any browser with no install, no accounts, and no server.
 
 ## Ways to play
 
@@ -10,6 +10,7 @@ A quiz-show review game for POLSCI 113, America in the World (Duke, Fall 2026). 
 Other rules:
 
 - **Boards.** Boards 1 to 4 share no clues. "Random mix" draws one clue per square from all four.
+- **IDs column.** One clue for each of the 79 terms on the final exam ID list. Each board holds three or four IDs per row and the game draws one of them each time, so replaying a board brings up different terms. After the answer, the game shows the term as it is worded on the ID list.
 - **Bonus wager.** One square in the 300 to 500 rows is a bonus clue. The player, or the team that picked it, bets from 100 up to their score, or up to 500 if they have less.
 - **Final round.** One clue that ties several weeks together. Everyone wagers before seeing it (teams write the wager down; the host types it in afterward).
 - **Keys.** Space shows the answer or continues, 1 to 4 pick a choice, Esc puts an untouched clue back.
@@ -24,7 +25,7 @@ Other rules:
 | `js/logic.js` | The rules: boards, scoring, wagers, saving |
 | `js/game.js` | The screens and controls |
 | `js/bank.js` | The questions, generated from the bank (do not edit by hand) |
-| `bank/question_bank.json` | The question bank, the single source of truth (125 questions) |
+| `bank/question_bank.json` | The question bank, the single source of truth (204 questions: 120 topic clues, 79 IDs, 5 finals) |
 | `bank/build_bank_js.py` | Rebuilds `js/bank.js` from the bank |
 | `bank/build_review_doc.py` | Rebuilds a readable Word and Markdown copy of the bank |
 | `tests/` | Automatic checks |
@@ -35,7 +36,7 @@ Other rules:
 2. Run `python3 bank/build_bank_js.py` (and `python3 bank/build_review_doc.py` for the readable copy; that one needs `python-docx`).
 3. Run `node --test tests/*.test.js`.
 
-Each question id ends in its board number (for example `SEC-300-2` is on Board 2), and each category needs four questions at each value.
+The third part of each question id is its board number (`SEC-300-2` and `IDS-300-2b` are both on Board 2). Each topic category needs four questions at each value; the IDs column needs at least one per board at each value. IDs items also carry `term`, the wording on the ID list, and use `"week": null` when the term is not taught in a discussion deck.
 
 ## Running it on your own computer
 
@@ -43,8 +44,8 @@ Open `index.html` in a browser. Or, from this folder, run `python3 -m http.serve
 
 ## Tests
 
-- `node --test tests/*.test.js` checks the bank's structure and the rules (20 tests).
-- `node tests/ui-drive.mjs <folder>` plays a full two-team game, a four-team game, and a full solo game in headless Chrome and saves screenshots. It needs the local server above on port 8766 and Chrome started with `--headless=new --remote-debugging-port=9334`.
+- `node --test tests/*.test.js` checks the bank's structure and the rules (22 tests).
+- `node tests/ui-drive.mjs <folder>` plays a full two-team game, a four-team game, and a full solo game in headless Chrome, opens the longest IDs clue at projector and laptop size, and saves screenshots. It needs the local server above on port 8766 and Chrome started with `--headless=new --remote-debugging-port=9334`.
 
 ## Putting it online with GitHub Pages
 
@@ -60,4 +61,4 @@ Things to know before publishing:
 
 ## Sources
 
-The questions come from the weekly discussion decks for Weeks 1 to 14 (there is no material for Weeks 4 and 13). News quizzes, exams, and grade files were not used.
+The six topic categories come from the weekly discussion decks for Weeks 1 to 14 (there is no material for Weeks 4 and 13). The IDs come from the final exam ID list: where a term is taught in a discussion deck the clue follows the deck and names the week; otherwise it uses the standard political science or international law definition and says so. News quizzes, exams, and grade files were not used.

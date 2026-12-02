@@ -16,11 +16,19 @@ items = bank["items"]
 cats = bank["categories"]
 LETTERS = "ABCD"
 
+def src(i):
+    week = f"Week {i['week']}, " if i.get("week") else ""
+    return f"{week}{i['reading']}; slide: {i['slide']}"
 def cell_items(cat, value): return sorted((i for i in items if i["cat"] == cat and i["value"] == value), key=lambda i: i["id"])
 finals = sorted((i for i in items if i["cat"] == "FINAL"), key=lambda i: i["id"])
+n_ids = sum(1 for i in items if i["cat"] == "IDS")
 INTRO = [
-    "125 questions: 6 categories × 5 point values × 4 questions each (120), plus 5 Final Jeopardy questions.",
-    "The last digit of each id is the board number, so the bank makes four complete boards with no repeats.",
+    f"{len(items)} questions: 6 topic categories × 5 point values × 4 questions each (120), "
+    f"{n_ids} IDs (one per term on the final-exam ID list), and 5 Final Jeopardy questions.",
+    "The third part of each id is the board number (PAR-300-2 and IDS-300-2b are on Board 2), so the bank makes four "
+    "complete boards with no repeats. The IDs column holds three or four terms per board in each row; the game draws one of them each time.",
+    "IDs items give the term as it appears on the ID list. Terms not taught in a discussion deck show no week and cite "
+    "'Final exam ID list, standard definition'.",
     "In team play the clue is shown alone and the host reveals the answer. In solo play the four choices are shown, "
     "in shuffled order. Here the correct choice is always listed first and marked.",
     "To change an item, send its id and the change. This file is rebuilt from the bank, so edits made here are not read back.",
@@ -29,7 +37,7 @@ INTRO = [
 # ---------------- Markdown ----------------
 md = [f"# POLSCI 113 Review Game: Question Bank", "", f"*{bank['version']}*", ""] + [f"- {t}" for t in INTRO] + [""]
 def md_item(i):
-    out = [f"**{i['id']}**  (Week {i['week']}, {i['reading']}; slide: {i['slide']})", "", f"Clue: {i['clue']}", "",
+    out = [f"**{i['id']}**  ({src(i)})", ""] + ([f"ID term: *{i['term']}*", ""] if i.get("term") else []) + [f"Clue: {i['clue']}", "",
            f"Answer: **{i['answer']}**", ""]
     out += [f"- {LETTERS[k]}. {c}{'  ✓' if k == 0 else ''}" for k, c in enumerate(i["choices"])]
     out += ["", f"Why: {i['explain']}", ""]
@@ -66,7 +74,10 @@ for t in INTRO:
 def docx_item(i):
     p = para(before=8, after=1); p.paragraph_format.keep_with_next = True
     r = p.add_run(i["id"]); r.bold = True; r.font.color.rgb = ORANGE
-    r = p.add_run(f"   Week {i['week']}, {i['reading']}; slide: {i['slide']}"); r.font.color.rgb = GRAY; r.font.size = Pt(9)
+    r = p.add_run(f"   {src(i)}"); r.font.color.rgb = GRAY; r.font.size = Pt(9)
+    if i.get("term"):
+        p = para(after=2); p.paragraph_format.keep_with_next = True
+        p.add_run("ID term: ").bold = True; p.add_run(i["term"]).italic = True
     p = para(after=2); p.paragraph_format.keep_with_next = True
     p.add_run("Clue: ").bold = True; p.add_run(i["clue"])
     p = para(after=2); p.paragraph_format.keep_with_next = True

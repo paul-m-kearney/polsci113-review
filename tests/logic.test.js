@@ -15,15 +15,33 @@ test('js/bank.js is in step with the bank', () => {
   assert.deepStrictEqual(built.items, bank.items);
   assert.deepStrictEqual(built.categories, bank.categories);
 });
+const CELLS = bank.categories.length * bank.values.length;   // 35
 test('fixed boards 1 to 4 fill every cell and share no clues', () => {
   const seen = new Set();
   for (const b of [1, 2, 3, 4]) {
     const ids = L.boardIds(game({ board: b }).board);
-    assert.strictEqual(ids.length, 30);
-    for (const id of ids) { assert.ok(id.endsWith('-' + b)); assert.ok(!seen.has(id)); seen.add(id); }
+    assert.strictEqual(ids.length, CELLS);
+    for (const id of ids) { assert.strictEqual(L.boardOf(L.itemOf(bank, id)), b); assert.ok(!seen.has(id)); seen.add(id); }
   }
-  assert.strictEqual(seen.size, 120);
+  assert.strictEqual(seen.size, 4 * CELLS);
   assert.deepStrictEqual([1, 2, 3, 4].map(b => game({ board: b }).board.finalId), ['FIN-1', 'FIN-2', 'FIN-3', 'FIN-4']);
+});
+test('the IDs column: a fixed board draws from its own IDs, other columns stay fixed, and replays reach every term', () => {
+  const idsOn = (b, v) => bank.items.filter(i => i.cat === 'IDS' && i.value === v && L.boardOf(i) === b).map(i => i.id).sort();
+  for (const b of [1, 2, 3, 4]) {
+    const fixed = JSON.stringify(Object.fromEntries(Object.entries(game({ board: b, seed: 1 }).board.cells).filter(([k]) => k !== 'IDS')));
+    const drawn = {};
+    for (let seed = 1; seed <= 80; seed++) {
+      const s = game({ board: b, seed });
+      assert.strictEqual(JSON.stringify(Object.fromEntries(Object.entries(s.board.cells).filter(([k]) => k !== 'IDS'))), fixed);
+      for (const v of bank.values) {
+        const id = s.board.cells.IDS[v];
+        assert.ok(idsOn(b, v).includes(id), `${id} is not on board ${b} at ${v}`);
+        (drawn[v] = drawn[v] || new Set()).add(id);
+      }
+    }
+    for (const v of bank.values) assert.deepStrictEqual([...drawn[v]].sort(), idsOn(b, v), `board ${b} ${v}: every term comes up`);
+  }
 });
 test('random board: one clue per cell with the right category and value, mixed across boards', () => {
   let mixed = false;
@@ -33,9 +51,9 @@ test('random board: one clue per cell with the right category and value, mixed a
       const it = L.itemOf(bank, s.board.cells[c.key][v]);
       assert.strictEqual(it.cat, c.key); assert.strictEqual(it.value, v);
     }
-    assert.strictEqual(new Set(L.boardIds(s.board)).size, 30);
+    assert.strictEqual(new Set(L.boardIds(s.board)).size, CELLS);
     assert.strictEqual(L.itemOf(bank, s.board.finalId).cat, 'FINAL');
-    if (new Set(L.boardIds(s.board).map(id => id.slice(-1))).size > 1) mixed = true;
+    if (new Set(L.boardIds(s.board).map(id => L.boardOf(L.itemOf(bank, id)))).size > 1) mixed = true;
   }
   assert.ok(mixed);
 });
@@ -70,7 +88,7 @@ test('team scoring: right adds, wrong subtracts when the penalty is on, and the 
   L.closeClue(s, id);
   assert.ok(L.isPlayed(s, id));
   assert.strictEqual(L.markAttempt(s, bank, id, 0, true), 0, 'a closed clue cannot be scored again');
-  assert.strictEqual(L.remaining(s), 29);
+  assert.strictEqual(L.remaining(s), CELLS - 1);
 });
 test('three and four teams: names, defaults, limits, and turn order', () => {
   const four = game({ teams: 4, names: ['Realists', 'Liberals', '', 'Constructivists'] });
@@ -129,7 +147,7 @@ test('a full game: board, final round, winner, and the missed list', () => {
   const s = game({ bonus: false }); const ids = L.boardIds(s.board);
   ids.forEach((id, n) => { if (n % 3 === 0) L.markAttempt(s, bank, id, n % 2, true); else if (n % 3 === 1) L.markAttempt(s, bank, id, 0, false); L.closeClue(s, id); });
   assert.ok(L.isBoardDone(s));
-  assert.strictEqual(L.missed(s, bank).length, 20);
+  assert.strictEqual(L.missed(s, bank).length, CELLS - Math.ceil(CELLS / 3));
   assert.strictEqual(L.markFinal(s, 0, 100, true), 0, 'no final scoring before the final round starts');
   L.startFinal(s);
   const before = s.players.map(p => p.score);
@@ -139,7 +157,7 @@ test('a full game: board, final round, winner, and the missed list', () => {
   L.finish(s);
   assert.strictEqual(s.phase, 'done');
   assert.deepStrictEqual(L.leaders(s), [1]);
-  assert.strictEqual(L.missed(s, bank).length, 20, 'the final was answered correctly by one team');
+  assert.strictEqual(L.missed(s, bank).length, CELLS - Math.ceil(CELLS / 3), 'the final was answered correctly by one team');
   const tie = game(); assert.deepStrictEqual(L.leaders(tie), [0, 1]);
 });
 test('edit scores and restore a saved game; reject damaged or stale saves', () => {

@@ -47,11 +47,11 @@ check('Board 1 selected', (await ev(`document.querySelector('[data-act=board][da
 await shot('01-setup-teams'); await noOverflow('setup');
 await click('[data-act=start]');
 check('board screen after start', (await screen()) === 'board');
-check('6 categories and 30 open cells', (await count('.cat')) === 6 && (await count('.cell:not(.played)')) === 30);
+check('7 categories (IDs last) and 35 open cells', (await count('.cat')) === 7 && (await count('.cell:not(.played)')) === 35 && (await text('.cat:last-child .cat-name .long')) === 'IDs');
 check('both team chips at 0', (await ev(`[...document.querySelectorAll('.chip-score')].map(e => e.textContent).join()`)) === '0,0');
 check('first team picks first', /Realists/.test(await text('.chip.picking')));
 let s = await state();
-check('fixed board 1 loaded', Object.values(s.board.cells.PAR).every(x => x.endsWith('-1')) && s.board.finalId === 'FIN-1');
+check('fixed board 1 loaded', Object.values(s.board.cells).every(col => Object.values(col).every(x => x.split('-')[2][0] === '1')) && s.board.finalId === 'FIN-1');
 await shot('02-board-teams'); await noOverflow('board');
 
 // a plain clue: wrong, then the other team right
@@ -147,7 +147,7 @@ check('[phone] setup, solo is the default', (await ev(`document.querySelector('[
 await shot('10-phone-setup'); await noOverflow('phone setup');
 await click('[data-act=board][data-v=random]'); await click('[data-act=start]');
 s = await state();
-check('[phone] solo game with one player', s.mode === 'solo' && s.players.length === 1 && (await count('.cell')) === 30);
+check('[phone] solo game with one player', s.mode === 'solo' && s.players.length === 1 && (await count('.cell')) === 35);
 await shot('11-phone-board'); await noOverflow('phone board');
 const correctIndex = idv => ev(`window.Logic.choiceOrder(window.__game.state, window.Logic.itemOf(window.BANK, ${JSON.stringify(idv)})).findIndex(c => c.correct)`);
 cid = plain(s); await click(`[data-id="${cid}"]`);
@@ -253,6 +253,25 @@ check('[laptop] longest clue fits without sideways scrolling', await ev(`documen
 await key('1'); await sleep(150); await shot('20-laptop-answered');
 check('[laptop] after answering, the Continue button is on screen', await ev(`(() => { const r = document.querySelector('[data-act=continue]').getBoundingClientRect(); return r.top >= 0 && r.bottom <= window.innerHeight; })()`));
 check('[laptop] tick and cross badges are drawn in the choices', /[\u2713]/.test(await ev(`[...document.querySelectorAll('.choice.right .choice-key')].map(e => e.textContent).join('')`)));
+
+// ===================== D. the IDs column: the longest IDs clue, team view, at projector and laptop size =====================
+const idsLongest = await ev(`(() => { const ids = window.BANK.items.filter(i => i.cat === 'IDS');
+  ids.sort((a, b) => (b.clue.length + b.explain.length) - (a.clue.length + a.explain.length)); return { id: ids[0].id, value: ids[0].value, term: ids[0].term }; })()`);
+for (const [w, h, tag] of [[1920, 1080, 'projector'], [1366, 768, 'laptop']]) {
+  await fresh(w, h, false);
+  await click('[data-act=mode][data-v=teams]'); await ev(`document.getElementById('optBonus').checked = false`); await click('[data-act=start]');
+  check(`[${tag}, IDs] the IDs column is on the board`, (await text('.cat:last-child .cat-name .long')) === 'IDs' && (await count('.cell')) === 35);
+  if (tag === 'projector') await shot('29-board-with-ids');
+  // put the longest IDs item on the board, save, reload, and resume the saved game
+  await ev(`(() => { const g = window.__game.state; g.board.cells.IDS[${idsLongest.value}] = ${JSON.stringify(idsLongest.id)}; localStorage.setItem('ps113:game', JSON.stringify(g)); })()`);
+  await send('Page.reload', { ignoreCache: true }); await sleep(600); await click('[data-act=resume]');
+  check(`[${tag}, IDs] the longest IDs clue opens`, (await click(`[data-id="${idsLongest.id}"]`)) && (await screen()) === 'clue');
+  await noOverflow(`${tag} IDs clue`); await shot(`30-${tag}-ids-clue`);
+  await key(' '); await click('[data-act=mark][data-p="0"][data-c="1"]'); await sleep(150);
+  check(`[${tag}, IDs] the answer names the ID-list term`, (await text('.answer')).includes('Final exam ID: ' + idsLongest.term));
+  await noOverflow(`${tag} IDs answer`); await shot(`31-${tag}-ids-answer`);
+  check(`[${tag}, IDs] Continue is on screen with the longest IDs answer showing`, await ev(`(() => { const r = document.querySelector('[data-act=continue]').getBoundingClientRect(); return r.top >= 0 && r.bottom <= window.innerHeight; })()`));
+}
 
 check('no page errors', pageErrors.length === 0, pageErrors.join(' | '));
 console.log(fails ? `\n${fails} FAILED` : '\nALL PASSED');

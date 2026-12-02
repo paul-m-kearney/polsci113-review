@@ -31,7 +31,10 @@
   const catOf = key => BANK.categories.find(c => c.key === key);
   const item = id => L.itemOf(BANK, id);
   const solo = () => G.mode === 'solo';
-  const source = it => `Week ${it.week} · ${esc(it.reading)}`;
+  // IDs drawn from the final-exam list rather than one week's deck have no week.
+  const source = it => (it.week ? `Week ${it.week} · ` : '') + esc(it.reading);
+  // IDs clues name the term as it appears on the final-exam ID list, so students can find it there.
+  const idTerm = (it, cls) => (it.term ? `<p class="${cls}">Final exam ID: ${esc(it.term)}</p>` : '');
   const badge = (done, correct, picked, i) => (done && correct ? '✓' : done && picked ? '✗' : i + 1);
 
   function ask(title, body, okLabel) {
@@ -56,7 +59,7 @@
   }
   function answerPanel(it) {
     return `<div class="answer" role="status"><span class="answer-label">Answer</span><p class="answer-text">${esc(it.answer)}</p>
-      <p class="answer-why">${esc(it.explain)}</p><p class="answer-src">${source(it)}</p></div>`;
+      <p class="answer-why">${esc(it.explain)}</p>${idTerm(it, 'answer-src')}<p class="answer-src">${source(it)}</p></div>`;
   }
 
   // Team play: the four choices on screen for everyone to read. The host still marks the answers;
@@ -72,7 +75,7 @@
     const boards = [1, 2, 3, 4, 'random'];
     app.innerHTML = `<section class="setup">
       <h1>Ready to review?</h1>
-      <p class="lede">Thirty clues across six categories, then one final round. Play alone to study, or split the room into as many as four teams.</p>
+      <p class="lede">Thirty-five clues across seven categories, including the final exam IDs, then one final round. Play alone to study, or split the room into as many as four teams.</p>
       ${resumable ? `<div class="resume"><span>You have a game in progress (${esc(s.players.map(p => p.name + ' ' + pts(p.score)).join(', '))}).</span>
         <button class="btn primary" data-act="resume">Resume game</button></div>` : ''}
       <h2>How are you playing?</h2>
@@ -90,7 +93,7 @@
       <div class="seg" role="group" aria-label="Board">
         ${boards.map(b => `<button data-act="board" data-v="${b}" aria-pressed="${String(setup.board) === String(b)}">${b === 'random' ? 'Random mix' : 'Board ' + b}</button>`).join('')}
       </div>
-      <p class="hint">Boards 1 to 4 share no clues. Random mix draws one clue per square from all four.</p>
+      <p class="hint">Boards 1 to 4 share no clues. Random mix draws one clue per square from all four. The IDs column draws new terms each game, so replaying a board brings up different IDs.</p>
       <h2>Options</h2>
       <label class="check"><input type="checkbox" id="optBonus" ${setup.bonus ? 'checked' : ''}> Hide one bonus wager clue on the board</label>
       ${setup.mode === 'teams' ? `<label class="check"><input type="checkbox" id="optPenalty" ${setup.penalty ? 'checked' : ''}> Wrong answers lose the clue's points</label>` : ''}
@@ -125,7 +128,7 @@
       }).join('')}</div>`).join('');
     app.innerHTML = `<section class="game">${scorebar()}
       ${done ? `<div class="banner"><span>The board is cleared.</span><button class="btn primary" data-act="final" data-primary>Go to the final round</button></div>` : ''}
-      <div class="board">${cols}</div>
+      <div class="board" style="--cols:${BANK.categories.length}">${cols}</div>
       <div class="row foot">
         <span class="left-count">${L.remaining(G)} clues left</span>
         ${!done ? '<button class="btn ghost" data-act="final">Skip to final round</button>' : ''}
@@ -268,7 +271,7 @@
       <div class="row"><button class="btn primary big" data-act="again" data-primary>Play again</button><button class="btn ghost" data-act="tosetup">Change settings</button></div>
       <h2>${solo() ? 'Review what you missed' : 'Clues nobody got'}</h2>
       ${miss.length ? `<ol class="review">${miss.map(it => `<li><p class="rev-clue">${esc(it.clue)}</p><p class="rev-ans">${esc(it.answer)}</p>
-        <p class="rev-why">${esc(it.explain)}</p><p class="rev-src">${it.cat === 'FINAL' ? 'Final round' : esc(catOf(it.cat).name)} · ${source(it)}</p></li>`).join('')}</ol>`
+        <p class="rev-why">${esc(it.explain)}</p>${idTerm(it, 'rev-src')}<p class="rev-src">${it.cat === 'FINAL' ? 'Final round' : esc(catOf(it.cat).name)} · ${source(it)}</p></li>`).join('')}</ol>`
         : `<p class="hint">${solo() ? 'Nothing to review: you got every clue you tried.' : 'Every clue was answered correctly by someone.'}</p>`}
     </section>`;
   }
